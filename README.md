@@ -62,3 +62,4 @@ Set the input and output levels properly before you touch a single knob, and sav
 Waves CLA Guitars is a product of Waves Audio Ltd. Product names and trademarks belong to their respective owners. This page is an independent write-up for Windows users and is not affiliated with or endorsed by Waves.
 
 <!-- m:f73d7bce36 -->
+
